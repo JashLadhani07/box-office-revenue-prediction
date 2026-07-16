@@ -122,6 +122,6 @@ Box-Office-Revenue-Prediction/
 * Explore **transformer-based hybrid models** for sequential trend learning
 
 ---
-LinkedIn: [linkedin.com/in/aaryan-lunis](https://linkedin.com/in/aaryan-lunis)
+LinkedIn: [linkedin.com/in/jash-ladhani](https://www.linkedin.com/in/jashladhani-jl0307/)
 
 ---
